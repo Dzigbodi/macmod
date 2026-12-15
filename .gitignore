@@ -1,0 +1,28 @@
+# R environment
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+
+# Raw and processed data
+input/raw/
+input/processed/
+
+# Generated outputs
+output/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Quarto
+.quarto/
+_site/
+
+# renv
+renv/library/
+renv/staging/
+
+# Operating system
+.DS_Store
+Thumbs.db
