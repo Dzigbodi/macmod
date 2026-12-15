@@ -5,6 +5,8 @@
 .Rproj.user/
 .Renviron
 
+# Setting
+setting/
 # Raw and processed data
 input/raw/
 input/processed/
